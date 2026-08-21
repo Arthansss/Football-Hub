@@ -1,0 +1,108 @@
+{
+  "teams": [
+    {
+      "id": "barca-0809",
+      "name": "FC Barcelona",
+      "season": "2008–09",
+      "manager": "Pep Guardiola",
+      "formation": "4-3-3",
+      "colorPrimary": "#A50044",
+      "colorSecondary": "#004D98",
+      "trophies": ["La Liga", "Copa del Rey", "Champions League", "Supercopa de España", "UEFA Super Cup", "Club World Cup"],
+      "keyPlayers": ["Lionel Messi", "Xavi", "Andrés Iniesta", "Samuel Eto'o", "Carles Puyol"],
+      "description": "Guardiola's first season in charge produced Spanish football's first treble, built around a possession game and a front three that redefined the position. Stats below are for the 38-game La Liga campaign.",
+      "stats": { "matchesPlayed": 38, "wins": 27, "draws": 6, "losses": 5, "goalsFor": 105, "goalsAgainst": 35 }
+    },
+    {
+      "id": "barca-1011",
+      "name": "FC Barcelona",
+      "season": "2010–11",
+      "manager": "Pep Guardiola",
+      "formation": "4-3-3",
+      "colorPrimary": "#A50044",
+      "colorSecondary": "#004D98",
+      "trophies": ["La Liga", "Champions League", "Supercopa de España"],
+      "keyPlayers": ["Lionel Messi", "Xavi", "Andrés Iniesta", "David Villa", "Gerard Piqué"],
+      "description": "Widely considered the peak of tiki-taka — the Wembley Champions League final win over Manchester United is still cited as one of the great European final performances. Stats below are for the 38-game La Liga campaign.",
+      "stats": { "matchesPlayed": 38, "wins": 30, "draws": 6, "losses": 2, "goalsFor": 95, "goalsAgainst": 21 }
+    },
+    {
+      "id": "milan-9394",
+      "name": "AC Milan",
+      "season": "1993–94",
+      "manager": "Fabio Capello",
+      "formation": "4-4-2",
+      "colorPrimary": "#FB090B",
+      "colorSecondary": "#000000",
+      "trophies": ["Serie A", "Champions League", "Supercoppa Italiana"],
+      "keyPlayers": ["Franco Baresi", "Paolo Maldini", "Marcel Desailly", "Demetrio Albertini"],
+      "description": "The defensive masterclass of the era — this Milan side beat a star-studded Barcelona 4-0 in the Champions League final while conceding barely a goal all season. Stats below are for the 34-game Serie A campaign.",
+      "stats": { "matchesPlayed": 34, "wins": 17, "draws": 12, "losses": 3, "goalsFor": 36, "goalsAgainst": 15 }
+    },
+    {
+      "id": "manutd-9899",
+      "name": "Manchester United",
+      "season": "1998–99",
+      "manager": "Sir Alex Ferguson",
+      "formation": "4-4-2",
+      "colorPrimary": "#DA291C",
+      "colorSecondary": "#FBE122",
+      "trophies": ["Premier League", "FA Cup", "Champions League"],
+      "keyPlayers": ["David Beckham", "Roy Keane", "Ryan Giggs", "Dwight Yorke", "Peter Schmeichel"],
+      "description": "The original treble winners — remembered forever for two stoppage-time goals against Bayern Munich in the Champions League final in Barcelona. Stats below are for the 38-game Premier League campaign.",
+      "stats": { "matchesPlayed": 38, "wins": 22, "draws": 13, "losses": 3, "goalsFor": 80, "goalsAgainst": 37 }
+    },
+    {
+      "id": "realmadrid-0102",
+      "name": "Real Madrid",
+      "season": "2001–02",
+      "manager": "Vicente del Bosque",
+      "formation": "4-3-3",
+      "colorPrimary": "#FFFFFF",
+      "colorSecondary": "#00529F",
+      "trophies": ["Champions League", "Supercopa de España"],
+      "keyPlayers": ["Zinedine Zidane", "Raúl", "Luís Figo", "Roberto Carlos"],
+      "description": "The Galácticos era's signature season, capped by Zidane's left-footed volley in the Champions League final — still one of the great final goals. Domestically it was a quieter year: they finished 3rd in La Liga (38-game campaign, stats below), with the Champions League the real prize.",
+      "stats": { "matchesPlayed": 38, "wins": 19, "draws": 9, "losses": 10, "goalsFor": 69, "goalsAgainst": 44 }
+    },
+    {
+      "id": "bayern-1213",
+      "name": "Bayern Munich",
+      "season": "2012–13",
+      "manager": "Jupp Heynckes",
+      "formation": "4-2-3-1",
+      "colorPrimary": "#DC052D",
+      "colorSecondary": "#0066B2",
+      "trophies": ["Bundesliga", "DFB-Pokal", "Champions League", "DFL-Supercup"],
+      "keyPlayers": ["Franck Ribéry", "Arjen Robben", "Manuel Neuer", "Philipp Lahm", "Bastian Schweinsteiger"],
+      "description": "A dominant treble season — clinched the Bundesliga with a still-standing record points tally and beat Borussia Dortmund in an all-German Champions League final at Wembley. Stats below are for the 34-game Bundesliga campaign.",
+      "stats": { "matchesPlayed": 34, "wins": 29, "draws": 4, "losses": 1, "goalsFor": 98, "goalsAgainst": 18 }
+    },
+    {
+      "id": "mancity-1718",
+      "name": "Manchester City",
+      "season": "2017–18",
+      "manager": "Pep Guardiola",
+      "formation": "4-3-3",
+      "colorPrimary": "#6CABDD",
+      "colorSecondary": "#1C2C5B",
+      "trophies": ["Premier League", "EFL Cup", "Community Shield"],
+      "keyPlayers": ["Kevin De Bruyne", "David Silva", "Sergio Agüero", "Fernandinho"],
+      "description": "'The Centurions' — first English top-flight team to reach 100 points in a season, playing a possession style that reshaped Premier League tactics.",
+      "stats": { "matchesPlayed": 38, "wins": 32, "draws": 4, "losses": 2, "goalsFor": 106, "goalsAgainst": 27 }
+    },
+    {
+      "id": "liverpool-1920",
+      "name": "Liverpool",
+      "season": "2019–20",
+      "manager": "Jürgen Klopp",
+      "formation": "4-3-3",
+      "colorPrimary": "#C8102E",
+      "colorSecondary": "#00B2A9",
+      "trophies": ["Premier League"],
+      "keyPlayers": ["Mohamed Salah", "Virgil van Dijk", "Sadio Mané", "Alisson"],
+      "description": "Ended a 30-year wait for the English league title, wrapping it up with seven games still to play — the heavy-metal press-and-transition football of the Klopp era at its peak.",
+      "stats": { "matchesPlayed": 38, "wins": 32, "draws": 3, "losses": 3, "goalsFor": 85, "goalsAgainst": 33 }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "facts": [
+    {
+      "id": "most-titles",
+      "category": "Records",
+      "title": "Brazil have won the most World Cups",
+      "detail": "Five titles: 1958, 1962, 1970, 1994, and 2002 — the only team to have played in every World Cup finals tournament."
+    },
+    {
+      "id": "top-scorer",
+      "category": "Records",
+      "title": "Kylian Mbappe is the all-time top scorer",
+      "detail": "22 goals for France across four tournaments (2018–2026), edging past Lionel Messi's 21."
+    },
+    {
+      "id": "fontaine-1958",
+      "category": "Records",
+      "title": "Most goals in a single tournament: 13",
+      "detail": "France's Just Fontaine scored 13 goals at the 1958 tournament in Sweden — a single-tournament record that has stood for over 60 years."
+    },
+    {
+      "id": "germany-brazil-2014",
+      "category": "Upsets",
+      "title": "Germany 7–1 Brazil, 2014 semi-final",
+      "detail": "Hosts Brazil were thrashed 7-1 in the semi-final, still the heaviest defeat ever suffered by a host nation at a World Cup."
+    },
+    {
+      "id": "saudi-argentina-2022",
+      "category": "Upsets",
+      "title": "Saudi Arabia stunned Argentina, 2022",
+      "detail": "Saudi Arabia beat a Messi-led Argentina 2-1 in the group stage — Argentina went on to win the whole tournament regardless."
+    },
+    {
+      "id": "usa-england-1950",
+      "category": "Upsets",
+      "title": "USA 1–0 England, 1950",
+      "detail": "One of the biggest shocks in football history — a part-time American side beat England, who were among the pre-tournament favourites."
+    },
+    {
+      "id": "whiteside-youngest",
+      "category": "Records",
+      "title": "Youngest ever World Cup player",
+      "detail": "Norman Whiteside of Northern Ireland played at 17 years and 41 days old in 1982."
+    },
+    {
+      "id": "sukur-fastest",
+      "category": "Records",
+      "title": "Fastest goal in World Cup history",
+      "detail": "Turkey's Hakan Şükür scored just 11 seconds into the third-place match against South Korea in 2002."
+    },
+    {
+      "id": "maracana-1950",
+      "category": "Records",
+      "title": "The largest World Cup crowd ever",
+      "detail": "An estimated 199,854 fans packed the Maracanã for the deciding match of the 1950 tournament, where Uruguay stunned host nation Brazil."
+    },
+    {
+      "id": "2026-final",
+      "category": "Records",
+      "title": "Spain won the 2026 World Cup",
+      "detail": "Spain beat Argentina 1-0 after extra time at MetLife Stadium in New Jersey — Ferran Torres, on as a substitute, scored the only goal in the 106th minute. It was Spain's second World Cup title."
+    },
+    {
+      "id": "2026-expansion",
+      "category": "Records",
+      "title": "2026 was the first 48-team World Cup",
+      "detail": "Co-hosted by the USA, Mexico, and Canada, the 2026 tournament expanded from 32 to 48 teams — the biggest format change in the competition's history."
+    },
+    {
+      "id": "messi-2022",
+      "category": "Records",
+      "title": "Messi lifted the trophy in 2022",
+      "detail": "Argentina beat France on penalties after a 3-3 draw in the 2022 final in Qatar — widely called one of the greatest World Cup finals ever played. Argentina couldn't defend the title in 2026, losing the final to Spain, despite a potential POTT performance from Messi."
+    }
+  ]
+}
